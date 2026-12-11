@@ -1,4 +1,4 @@
-VERIDATA
+VeriData
 
 상품 데이터 검수 및 운영 프로세스 자동화 프로젝트
 
